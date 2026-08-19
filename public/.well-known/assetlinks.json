@@ -1,0 +1,13 @@
+   [
+     {
+       "relation": ["delegate_permission/common.handle_all_urls"],
+       "target": {
+         "namespace": "android_app",
+         "package_name": "br.com.gibifolio",
+         "sha256_cert_fingerprints": [
+           "45:91:1B:02:E8:18:90:C8:C7:FD:BB:7E:54:00:75:45:5D:BF:36:0D:A4:3C:CD:85:26:DD:81:DA:8F:CB:8A:15",
+           "60:0F:01:F7:CA:95:7D:E5:68:1D:4E:EE:6A:D1:20:9B:E9:B5:6F:DD:87:D2:5E:59:57:06:64:66:E1:AA:56:E6"
+         ]
+       }
+     }
+   ]
