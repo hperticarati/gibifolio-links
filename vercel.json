@@ -1,0 +1,7 @@
+   {
+     "rewrites": [
+       { "source": "/titleDetailPage", "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/titleDetailPage" },
+       { "source": "/issueDetailPage", "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/issueDetailPage" },
+       { "source": "/listDetailPage", "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/listDetailPage" }
+     ]
+   }
