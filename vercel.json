@@ -1,7 +1,27 @@
-   {
-     "rewrites": [
-       { "source": "/titleDetailPage", "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/titleDetailPage" },
-       { "source": "/issueDetailPage", "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/issueDetailPage" },
-       { "source": "/listDetailPage", "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/listDetailPage" }
-     ]
-   }
+{
+  "rewrites": [
+    {
+      "source": "/titleDetailPage",
+      "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/titleDetailPage"
+    },
+    {
+      "source": "/issueDetailPage",
+      "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/issueDetailPage"
+    },
+    {
+      "source": "/listDetailPage",
+      "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/listDetailPage"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ]
+    }
+  ]
+}
