@@ -6,7 +6,8 @@
         "components": [
           { "/": "/titleDetailPage*" },
           { "/": "/issueDetailPage*" },
-          { "/": "/listDetailPage*" }
+          { "/": "/listDetailPage*" },
+          { "/": "/u/*" }
         ]
       }
     ]

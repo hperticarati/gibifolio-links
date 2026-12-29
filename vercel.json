@@ -11,6 +11,10 @@
     {
       "source": "/listDetailPage",
       "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/listDetailPage"
+    },
+    {
+      "source": "/u/:slug",
+      "destination": "https://dlxinhmwtgrsqhwhmepg.supabase.co/functions/v1/share/u/:slug"
     }
   ],
   "headers": [
